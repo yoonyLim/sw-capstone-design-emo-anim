@@ -1,0 +1,66 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <Style src="Lab.uss" />
+    <ui:VisualElement name="interface" class="lab" picking-mode="Ignore">
+        <ui:VisualElement class="captions" picking-mode="Ignore">
+            <ui:Label name="source-caption" picking-mode="Ignore" />
+            <ui:Label name="preview-caption" picking-mode="Ignore" />
+        </ui:VisualElement>
+        <ui:VisualElement name="controls">
+            <ui:VisualElement class="row">
+                <ui:Button name="open-wav" text="Open WAV" tooltip="Choose a local WAV file up to 3 minutes long" />
+                <ui:Button name="speech-demo" text="Speech demo" />
+                <ui:Label text="Mode" class="group" />
+                <ui:Button name="limb" text="Limb" tooltip="Compare the separated model with per-part latent conditioning on the same WAV" />
+                <ui:Button name="separated" text="Separated" tooltip="Compare the previous Automatic model with separate timing, activity and emotion branches" />
+                <ui:Button name="emotion" text="Emotion" tooltip="Compare matched audio-only and emotion-conditioned models" />
+                <ui:Button name="direct" text="Direct" tooltip="Original audio-only model with optional arm style" />
+                <ui:Button name="retrieval" text="Clip matching" tooltip="Select and blend the 160 stored gestures" />
+                <ui:Button name="comparison" text="Reconstruction" tooltip="Load the recorded motion and its reconstruction" />
+                <ui:Button name="baseline" text="Use original" tooltip="Switch only the left skeleton between the matched audio control and the earlier Direct model" />
+                <ui:Label name="status" />
+                <ui:Button name="toggle-ui" text="Hide UI (H)" tooltip="Press H to show the controls again" />
+            </ui:VisualElement>
+            <ui:VisualElement class="row">
+                <ui:VisualElement name="separated-info" class="row options">
+                    <ui:Label text="Same WAV, automatic emotion on both sides" />
+                </ui:VisualElement>
+                <ui:VisualElement name="conditions" class="row options">
+                    <ui:Label text="Input" />
+                    <ui:Button name="condition-Automatic" text="Automatic" tooltip="Use the emotion embedding extracted from this WAV" />
+                    <ui:Button name="condition-Neutral" text="Neutral" tooltip="Run the label-conditioned model with Neutral selected manually" />
+                    <ui:Button name="condition-Happiness" text="Happiness" tooltip="Run the label-conditioned model with Happiness selected manually" />
+                    <ui:Button name="condition-Anger" text="Anger" tooltip="Run the label-conditioned model with Anger selected manually" />
+                    <ui:Button name="condition-Sadness" text="Sadness" tooltip="Run the label-conditioned model with Sadness selected manually" />
+                    <ui:Button name="condition-Contempt" text="Contempt" tooltip="Run the label-conditioned model with Contempt selected manually" />
+                    <ui:Button name="condition-Surprise" text="Surprise" tooltip="Run the label-conditioned model with Surprise selected manually" />
+                    <ui:Button name="condition-Fear" text="Fear" tooltip="Run the label-conditioned model with Fear selected manually" />
+                    <ui:Button name="condition-Disgust" text="Disgust" tooltip="Run the label-conditioned model with Disgust selected manually" />
+                </ui:VisualElement>
+                <ui:VisualElement name="manual-style" class="row options">
+                    <ui:Label text="Style" />
+                    <ui:Button name="neutral" text="Neutral" />
+                    <ui:Button name="expansive" text="Expansive" />
+                    <ui:Button name="subdued" text="Subdued" />
+                    <ui:Label text="Strength" class="group" />
+                    <ui:Slider name="strength" low-value="0" high-value="1" value="1" tooltip="Strength of the fitted arm control" />
+                    <ui:Label name="strength-value" text="100%" />
+                    <ui:Label text="Arms" class="group" />
+                    <ui:Button name="both" text="Both" />
+                    <ui:Button name="left" text="Left" />
+                    <ui:Button name="right" text="Right" />
+                </ui:VisualElement>
+                <ui:Label text="View" class="group" />
+                <ui:Button name="front" text="Front" />
+                <ui:Button name="three-quarter" text="Angle" />
+                <ui:Button name="side" text="Side" />
+            </ui:VisualElement>
+            <ui:VisualElement class="row">
+                <ui:Button name="playback" text="Play" />
+                <ui:Button name="restart" text="Restart" />
+                <ui:Slider name="timeline" low-value="0" high-value="20" tooltip="Shared playback position" />
+                <ui:Label name="playback-time" text="00:00.0 / 00:20.0" />
+                <ui:Button name="sound" text="Muted" tooltip="Toggle sound during playback" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Motion review</title>
+<style>
+  :root { font-family: "Segoe UI", system-ui, sans-serif; color: #142824; background: #f2f4ee; font-synthesis: none; }
+  * { box-sizing: border-box; }
+  body { margin: 0; }
+  main { max-width: 1120px; margin: auto; padding: 36px 28px 48px; }
+  header { border-bottom: 1px solid #c8d1c5; padding-bottom: 24px; margin-bottom: 25px; }
+  .kicker { color: #3b6054; font-size: .8rem; font-weight: 700; letter-spacing: .11em; text-transform: uppercase; }
+  h1 { font-size: clamp(2rem, 4vw, 3.5rem); letter-spacing: -.045em; line-height: 1.06; margin: 8px 0 14px; }
+  h2 { margin: 0; font-size: 1.15rem; }
+  p { line-height: 1.5; margin: 6px 0; }
+  header p { max-width: 680px; color: #3d5750; }
+  .status { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; margin-bottom: 12px; }
+  .status p { color: #3d5750; margin: 0; }
+  progress { width: 135px; height: 12px; margin: 0 5px 2px; accent-color: #26735a; vertical-align: middle; }
+  .grid { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(300px, 1fr); gap: 22px; }
+  .panel { min-width: 0; background: #fbfcf7; border: 1px solid #c8d1c5; border-radius: 13px; overflow: hidden; }
+  .motion { margin: 0; background: #17251f; color: #fff; display: grid; min-height: 270px; place-items: center; }
+  .motion img { display: block; width: 100%; max-height: 58vh; object-fit: contain; }
+  .viewer-footer { padding: 15px 16px; }
+  .viewer-footer nav { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+  .viewer-footer nav strong { flex-grow: 1; text-align: center; font-variant-numeric: tabular-nums; }
+  details { border-top: 1px solid #c8d1c5; padding: 12px 16px; }
+  details img { display: block; width: 100%; margin-top: 10px; }
+  summary { cursor: pointer; }
+  form { padding: 17px; }
+  fieldset { border: 0; padding: 0; margin: 0 0 15px; min-width: 0; }
+  legend, .note-label { font-weight: 650; margin-bottom: 7px; }
+  .choices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+  #confidence .choices { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .choice { display: flex; align-items: center; gap: 6px; border: 1px solid #c8d1c5; border-radius: 7px; padding: 8px 7px; cursor: pointer; }
+  .choice:has(:checked) { border-color: #327b63; background: #e2f1e8; }
+  input { accent-color: #226e56; margin: 0; }
+  textarea { display: block; width: 100%; min-height: 76px; resize: vertical; background: #fff; border: 1px solid #bac8bb; border-radius: 7px; padding: 7px 9px; color: inherit; font: inherit; }
+  small { color: #3d5750; }
+  button { border: 1px solid #b2c1b3; border-radius: 7px; background: #fff; color: #173e33; cursor: pointer; padding: 8px 11px; min-height: 39px; font: inherit; font-weight: 650; }
+  button:hover:enabled { background: #eaf3ea; }
+  button:disabled { opacity: .48; cursor: default; }
+  button.primary { background: #226e56; border-color: #226e56; color: #fff; }
+  button.primary:hover:enabled { background: #185742; }
+  :focus-visible { outline: 3px solid #1573ae; outline-offset: 3px; }
+  .actions { margin-top: 15px; display: flex; flex-wrap: wrap; gap: 8px; }
+  .action-hint { margin-top: 7px; font-size: .84rem; color: #3d5750; }
+  .other-session { font-size: .83rem; margin-top: 18px; }
+  [hidden] { display: none !important; }
+  @media (max-width: 760px) {
+    main { padding: 22px 14px 30px; }
+    .grid { grid-template-columns: 1fr; gap: 12px; }
+    .motion { min-height: 200px; }
+    .motion img { max-height: 43vh; }
+  }
+</style>
+<main>
+  <header>
+    <div class="kicker">Blind motion review</div>
+    <h1>What does the movement convey?</h1>
+    <p>Watch both views and the full muted clip before rating the body language. Choose <strong>Unclear</strong> if the movement does not give you a confident label. Rate each clip independently.</p>
+  </header>
+  <p id="empty" hidden>No clips are available in this review packet.</p>
+  <section id="review" hidden aria-label="Review clips">
+    <div class="status">
+      <h2 id="clip-heading" tabindex="-1">Clip</h2>
+      <p><progress id="progress" aria-label="Review progress"></progress> <span id="progress-label" aria-live="polite"></span></p>
+    </div>
+    <div class="grid">
+      <div class="panel">
+        <figure class="motion"><img id="motion" alt="Silent animation of the same skeleton motion from two views"></figure>
+        <div class="viewer-footer">
+          <nav aria-label="Clip navigation">
+            <button type="button" id="previous" aria-keyshortcuts="ArrowLeft">Previous</button>
+            <strong id="position"></strong>
+            <button type="button" id="replay">Replay</button>
+            <button type="button" id="next" aria-keyshortcuts="ArrowRight">Next</button>
+          </nav>
+        </div>
+        <details id="contact"><summary>View sampled frames</summary><img id="sheet" alt="Sampled still frames in time order"></details>
+      </div>
+      <div class="panel">
+        <form id="rating">
+          <fieldset id="emotion">
+            <legend>Perceived emotion</legend>
+            <div class="choices">
+              <label class="choice"><input type="radio" name="emotion" value="neutral">Neutral</label>
+              <label class="choice"><input type="radio" name="emotion" value="happiness">Happiness</label>
+              <label class="choice"><input type="radio" name="emotion" value="sadness">Sadness</label>
+              <label class="choice"><input type="radio" name="emotion" value="unclear">Unclear</label>
+            </div>
+          </fieldset>
+          <fieldset id="confidence">
+            <legend>Confidence in your rating</legend>
+            <div class="choices">
+              <label class="choice"><input type="radio" name="confidence" value="low">Low</label>
+              <label class="choice"><input type="radio" name="confidence" value="medium">Medium</label>
+              <label class="choice"><input type="radio" name="confidence" value="high">High</label>
+            </div>
+          </fieldset>
+          <label class="note-label" for="notes">Notes <small>(optional)</small></label>
+          <textarea id="notes" maxlength="1000" placeholder="Which movement, posture, or moment shaped your rating?"></textarea>
+          <div class="actions">
+            <button type="button" id="download" class="primary">Download ratings</button>
+          </div>
+          <p class="action-hint" id="hint" aria-live="polite"></p>
+          <p class="action-hint" id="storage-note" hidden>Your browser is keeping ratings for this open page only. Download before closing it.</p>
+        </form>
+      </div>
+    </div>
+    <button type="button" class="other-session" id="new-reviewer">Start a separate review</button>
+  </section>
+</main>
+<script>
+  "use strict";
+  const stimuli = /* STIMULI */ [];
+  const element = (id) => document.getElementById(id);
+  const form = element("rating");
+  const emotions = new Set(["neutral", "happiness", "sadness", "unclear"]);
+  const confidences = new Set(["low", "medium", "high"]);
+  const storageKey = `emo-anim-review-v1:${stimuli.map((item) => item.id).join("|")}`;
+  const stamp = () => new Date().toISOString();
+  const makeSession = () => ({
+    reviewer_id: globalThis.crypto?.randomUUID?.() ?? `review-${Date.now()}-${Math.random().toString(36).slice(2)}`,
+    started_at: stamp(), index: 0, ratings: {}
+  });
+  const completed = (rating) => rating && emotions.has(rating.emotion) && confidences.has(rating.confidence);
+
+  function restore() {
+    try {
+      const previous = JSON.parse(localStorage.getItem(storageKey));
+      if (previous && typeof previous.reviewer_id === "string" && previous.ratings && Number.isInteger(previous.index)) {
+        return previous;
+      }
+    } catch (_) {
+      element("storage-note").hidden = false;
+    }
+    return makeSession();
+  }
+  let session = restore();
+  let current = null;
+  let replayCount = 0;
+
+  function persist() {
+    try {
+      localStorage.setItem(storageKey, JSON.stringify(session));
+    } catch (_) {
+      element("storage-note").hidden = false;
+    }
+  }
+
+  function refreshProgress() {
+    const count = stimuli.filter((item) => completed(session.ratings[item.id])).length;
+    element("progress").max = stimuli.length;
+    element("progress").value = count;
+    element("progress-label").textContent = `${count} of ${stimuli.length} rated`;
+    element("download").disabled = count !== stimuli.length;
+    element("hint").textContent = count === stimuli.length ? "Download your completed ratings." : "Complete an emotion and confidence rating for every clip.";
+  }
+
+  function playback() {
+    const motion = new URL(current.gif, document.baseURI);
+    motion.searchParams.set("play", String(++replayCount));
+    element("motion").src = motion.href;
+  }
+
+  function show(index, focus = false) {
+    if (index < 0 || index >= stimuli.length) return;
+    current = stimuli[index];
+    session.index = index;
+    element("clip-heading").textContent = `Clip ${current.id}`;
+    element("position").textContent = `${index + 1} / ${stimuli.length}`;
+    element("previous").disabled = index === 0;
+    element("next").disabled = index === stimuli.length - 1;
+    const contact = element("contact");
+    contact.open = false;
+    contact.hidden = !current.sheet;
+    if (current.sheet) element("sheet").src = current.sheet;
+    else element("sheet").removeAttribute("src");
+    playback();
+    const value = session.ratings[current.id] ?? {};
+    for (const radio of form.querySelectorAll('input[type="radio"]')) {
+      radio.checked = radio.value === value[radio.name];
+    }
+    element("notes").value = value.notes ?? "";
+    refreshProgress();
+    persist();
+    if (focus) element("clip-heading").focus();
+  }
+
+  function saveCurrent() {
+    if (!current) return;
+    const values = new FormData(form);
+    session.ratings[current.id] = {
+      emotion: values.get("emotion"), confidence: values.get("confidence"), notes: element("notes").value
+    };
+    persist();
+    refreshProgress();
+  }
+
+  function download() {
+    if (!stimuli.every((item) => completed(session.ratings[item.id]))) return;
+    const record = {
+      schema: "emo-anim-blind-review-v1", reviewer_id: session.reviewer_id, started_at: session.started_at,
+      exported_at: stamp(), ratings: stimuli.map(({id}) => ({id, ...session.ratings[id]}))
+    };
+    const blob = new Blob([JSON.stringify(record, null, 2) + "\n"], {type: "application/json"});
+    const link = document.createElement("a");
+    link.href = URL.createObjectURL(blob);
+    link.download = `motion-review-${session.reviewer_id}.json`;
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(link.href), 1000);
+    element("hint").textContent = "Ratings downloaded. Keep the JSON file for scoring.";
+  }
+
+  form.addEventListener("submit", (event) => event.preventDefault());
+  form.addEventListener("input", saveCurrent);
+  element("previous").addEventListener("click", () => show(session.index - 1, true));
+  element("next").addEventListener("click", () => show(session.index + 1, true));
+  element("replay").addEventListener("click", playback);
+  element("download").addEventListener("click", download);
+  element("new-reviewer").addEventListener("click", () => {
+    const active = Object.values(session.ratings).some((value) => value.emotion || value.confidence || value.notes);
+    if (active && !confirm("This replaces the saved ratings in this browser. Download them first if you want to keep them.")) return;
+    session = makeSession();
+    show(0, true);
+  });
+  document.addEventListener("keydown", (event) => {
+    if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey || event.target.closest("input, textarea, button, summary")) return;
+    if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
+      event.preventDefault();
+      show(session.index + (event.key === "ArrowLeft" ? -1 : 1), true);
+    }
+  });
+  if (stimuli.length) {
+    element("review").hidden = false;
+    show(Math.max(0, Math.min(session.index, stimuli.length - 1)));
+  } else {
+    element("empty").hidden = false;
+  }
+</script>
+</html>

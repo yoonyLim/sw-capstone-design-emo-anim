@@ -1,0 +1,9 @@
+# Versions detected in the existing emo-anim Conda environment (Python 3.9).
+# Preparation/manifest commands themselves use only Python's standard library.
+--extra-index-url https://download.pytorch.org/whl/cu118
+torch==2.7.1+cu118
+torchaudio==2.7.1+cu118
+numpy==2.0.2
+scipy==1.13.1
+timm==0.4.5
+tqdm==4.67.3

@@ -227,3 +227,22 @@ __marimo__/
 # model files
 *.pth
 *.onnx
+*.pt
+
+# Research configuration and reproducible dataset metadata
+!configs/**/*.json
+!assets/skeletons/*.json
+!manifests/**/*.json
+!manifests/**/*.jsonl
+!manifests/**/*.csv
+assets/skeletons/*.fbx
+assets/skeletons/*.blend
+assets/skeletons/*.blend1
+runs/
+blender_addons/*.zip
+!blender_addons/installation_report.json
+!blender_addons/viewer_test_report.json
+assets/blender/*.blend
+assets/blender/*.blend1
+assets/blender/*.fbx
+!assets/blender/*.json

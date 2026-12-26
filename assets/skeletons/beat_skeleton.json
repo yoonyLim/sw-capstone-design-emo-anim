@@ -1,0 +1,1293 @@
+{
+  "schema_version": 1,
+  "joints": [
+    {
+      "name": "Hips",
+      "parent": -1,
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "channels": [
+        "Xposition",
+        "Yposition",
+        "Zposition",
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 0,
+      "end_sites": []
+    },
+    {
+      "name": "Spine",
+      "parent": 0,
+      "offset": [
+        0.0,
+        8.340413,
+        -2.71395
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 6,
+      "end_sites": []
+    },
+    {
+      "name": "Spine1",
+      "parent": 1,
+      "offset": [
+        0.0,
+        11.909995,
+        -2.100054
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 9,
+      "end_sites": []
+    },
+    {
+      "name": "Spine2",
+      "parent": 2,
+      "offset": [
+        0.0,
+        12.047703,
+        -1.054038
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 12,
+      "end_sites": []
+    },
+    {
+      "name": "Spine3",
+      "parent": 3,
+      "offset": [
+        0.0,
+        12.093727,
+        -0.0
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 15,
+      "end_sites": []
+    },
+    {
+      "name": "Neck",
+      "parent": 4,
+      "offset": [
+        0.0,
+        15.54908,
+        1.554907
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 18,
+      "end_sites": []
+    },
+    {
+      "name": "Neck1",
+      "parent": 5,
+      "offset": [
+        0.0,
+        4.68734,
+        0.410089
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 21,
+      "end_sites": []
+    },
+    {
+      "name": "Head",
+      "parent": 6,
+      "offset": [
+        0.0,
+        4.633774,
+        0.817058
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 24,
+      "end_sites": []
+    },
+    {
+      "name": "HeadEnd",
+      "parent": 7,
+      "offset": [
+        0.0,
+        9.727722,
+        0.0
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 27,
+      "end_sites": [
+        [
+          0.0,
+          9.727722,
+          -0.0
+        ]
+      ]
+    },
+    {
+      "name": "RightShoulder",
+      "parent": 4,
+      "offset": [
+        0.0,
+        11.106487,
+        6.072617
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 30,
+      "end_sites": []
+    },
+    {
+      "name": "RightArm",
+      "parent": 9,
+      "offset": [
+        -19.427898,
+        8e-06,
+        0.0
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 33,
+      "end_sites": []
+    },
+    {
+      "name": "RightForeArm",
+      "parent": 10,
+      "offset": [
+        -29.35075,
+        8e-06,
+        0.0
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 36,
+      "end_sites": []
+    },
+    {
+      "name": "RightHand",
+      "parent": 11,
+      "offset": [
+        -27.018089,
+        8e-06,
+        0.0
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 39,
+      "end_sites": []
+    },
+    {
+      "name": "RightHandMiddle1",
+      "parent": 12,
+      "offset": [
+        -9.244034,
+        4e-06,
+        0.0
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 42,
+      "end_sites": []
+    },
+    {
+      "name": "RightHandMiddle2",
+      "parent": 13,
+      "offset": [
+        -4.870026,
+        0.0,
+        0.0
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 45,
+      "end_sites": []
+    },
+    {
+      "name": "RightHandMiddle3",
+      "parent": 14,
+      "offset": [
+        -3.169075,
+        0.0,
+        0.0
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 48,
+      "end_sites": []
+    },
+    {
+      "name": "RightHandMiddle4",
+      "parent": 15,
+      "offset": [
+        -1.888374,
+        0.0,
+        0.0
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 51,
+      "end_sites": [
+        [
+          -1.888367,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "RightHandRing",
+      "parent": 12,
+      "offset": [
+        -0.25,
+        -0.25,
+        -0.956503
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 54,
+      "end_sites": []
+    },
+    {
+      "name": "RightHandRing1",
+      "parent": 17,
+      "offset": [
+        -8.140221,
+        4e-06,
+        -0.734604
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 57,
+      "end_sites": []
+    },
+    {
+      "name": "RightHandRing2",
+      "parent": 18,
+      "offset": [
+        -4.501564,
+        0.0,
+        -0.406238
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 60,
+      "end_sites": []
+    },
+    {
+      "name": "RightHandRing3",
+      "parent": 19,
+      "offset": [
+        -3.06884,
+        0.0,
+        -0.276944
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 63,
+      "end_sites": []
+    },
+    {
+      "name": "RightHandRing4",
+      "parent": 20,
+      "offset": [
+        -1.869919,
+        0.0,
+        -0.168749
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 66,
+      "end_sites": [
+        [
+          -1.869919,
+          0.0,
+          -0.168749
+        ]
+      ]
+    },
+    {
+      "name": "RightHandPinky",
+      "parent": 17,
+      "offset": [
+        -0.163017,
+        -0.25,
+        -0.975101
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 69,
+      "end_sites": []
+    },
+    {
+      "name": "RightHandPinky1",
+      "parent": 22,
+      "offset": [
+        -6.681488,
+        4e-06,
+        -1.494111
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 72,
+      "end_sites": []
+    },
+    {
+      "name": "RightHandPinky2",
+      "parent": 23,
+      "offset": [
+        -3.580948,
+        0.0,
+        -0.800769
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 75,
+      "end_sites": []
+    },
+    {
+      "name": "RightHandPinky3",
+      "parent": 24,
+      "offset": [
+        -2.276527,
+        0.0,
+        -0.509077
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 78,
+      "end_sites": []
+    },
+    {
+      "name": "RightHandPinky4",
+      "parent": 25,
+      "offset": [
+        -1.690346,
+        0.0,
+        -0.377994
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 81,
+      "end_sites": [
+        [
+          -1.690346,
+          0.0,
+          -0.377994
+        ]
+      ]
+    },
+    {
+      "name": "RightHandIndex",
+      "parent": 12,
+      "offset": [
+        -0.25,
+        -0.25,
+        0.956503
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 84,
+      "end_sites": []
+    },
+    {
+      "name": "RightHandIndex1",
+      "parent": 27,
+      "offset": [
+        -8.934097,
+        4e-06,
+        0.806247
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 87,
+      "end_sites": []
+    },
+    {
+      "name": "RightHandIndex2",
+      "parent": 28,
+      "offset": [
+        -4.694687,
+        0.0,
+        0.423666
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 90,
+      "end_sites": []
+    },
+    {
+      "name": "RightHandIndex3",
+      "parent": 29,
+      "offset": [
+        -2.811722,
+        0.0,
+        0.253741
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 93,
+      "end_sites": []
+    },
+    {
+      "name": "RightHandIndex4",
+      "parent": 30,
+      "offset": [
+        -1.709946,
+        0.0,
+        0.154312
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 96,
+      "end_sites": [
+        [
+          -1.709946,
+          0.0,
+          0.154312
+        ]
+      ]
+    },
+    {
+      "name": "RightHandThumb1",
+      "parent": 27,
+      "offset": [
+        -0.163017,
+        -0.75,
+        0.975101
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 99,
+      "end_sites": []
+    },
+    {
+      "name": "RightHandThumb2",
+      "parent": 32,
+      "offset": [
+        -5.411659,
+        0.835533,
+        2.244703
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 102,
+      "end_sites": []
+    },
+    {
+      "name": "RightHandThumb3",
+      "parent": 33,
+      "offset": [
+        -3.567184,
+        0.550758,
+        1.479634
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 105,
+      "end_sites": []
+    },
+    {
+      "name": "RightHandThumb4",
+      "parent": 34,
+      "offset": [
+        -2.150558,
+        0.332031,
+        0.892029
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 108,
+      "end_sites": [
+        [
+          -2.150558,
+          0.332035,
+          0.89203
+        ]
+      ]
+    },
+    {
+      "name": "LeftShoulder",
+      "parent": 4,
+      "offset": [
+        0.0,
+        11.106487,
+        6.072617
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 111,
+      "end_sites": []
+    },
+    {
+      "name": "LeftArm",
+      "parent": 36,
+      "offset": [
+        19.427898,
+        8e-06,
+        0.0
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 114,
+      "end_sites": []
+    },
+    {
+      "name": "LeftForeArm",
+      "parent": 37,
+      "offset": [
+        29.35075,
+        8e-06,
+        0.0
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 117,
+      "end_sites": []
+    },
+    {
+      "name": "LeftHand",
+      "parent": 38,
+      "offset": [
+        27.018089,
+        8e-06,
+        0.0
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 120,
+      "end_sites": []
+    },
+    {
+      "name": "LeftHandMiddle1",
+      "parent": 39,
+      "offset": [
+        9.402672,
+        4e-06,
+        0.0
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 123,
+      "end_sites": []
+    },
+    {
+      "name": "LeftHandMiddle2",
+      "parent": 40,
+      "offset": [
+        4.950096,
+        0.0,
+        0.0
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 126,
+      "end_sites": []
+    },
+    {
+      "name": "LeftHandMiddle3",
+      "parent": 41,
+      "offset": [
+        3.211952,
+        0.0,
+        0.0
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 129,
+      "end_sites": []
+    },
+    {
+      "name": "LeftHandMiddle4",
+      "parent": 42,
+      "offset": [
+        1.927605,
+        0.0,
+        0.0
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 132,
+      "end_sites": [
+        [
+          1.927605,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "LeftHandRing",
+      "parent": 39,
+      "offset": [
+        0.25,
+        -0.25,
+        -0.90616
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 135,
+      "end_sites": []
+    },
+    {
+      "name": "LeftHandRing1",
+      "parent": 44,
+      "offset": [
+        8.286079,
+        4e-06,
+        -0.747767
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 138,
+      "end_sites": []
+    },
+    {
+      "name": "LeftHandRing2",
+      "parent": 45,
+      "offset": [
+        4.585472,
+        0.0,
+        -0.41381
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 141,
+      "end_sites": []
+    },
+    {
+      "name": "LeftHandRing3",
+      "parent": 46,
+      "offset": [
+        3.12442,
+        0.0,
+        -0.281959
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 144,
+      "end_sites": []
+    },
+    {
+      "name": "LeftHandRing4",
+      "parent": 47,
+      "offset": [
+        1.908768,
+        0.0,
+        -0.172254
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 147,
+      "end_sites": [
+        [
+          1.908768,
+          0.0,
+          -0.172255
+        ]
+      ]
+    },
+    {
+      "name": "LeftHandPinky",
+      "parent": 44,
+      "offset": [
+        0.167542,
+        -0.25,
+        -0.924962
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 150,
+      "end_sites": []
+    },
+    {
+      "name": "LeftHandPinky1",
+      "parent": 49,
+      "offset": [
+        6.823502,
+        4e-06,
+        -1.525868
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 153,
+      "end_sites": []
+    },
+    {
+      "name": "LeftHandPinky2",
+      "parent": 50,
+      "offset": [
+        3.64283,
+        0.0,
+        -0.814608
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 156,
+      "end_sites": []
+    },
+    {
+      "name": "LeftHandPinky3",
+      "parent": 51,
+      "offset": [
+        2.333107,
+        0.0,
+        -0.521728
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 159,
+      "end_sites": []
+    },
+    {
+      "name": "LeftHandPinky4",
+      "parent": 52,
+      "offset": [
+        1.725464,
+        0.0,
+        -0.385847
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 162,
+      "end_sites": [
+        [
+          1.725464,
+          0.0,
+          -0.385848
+        ]
+      ]
+    },
+    {
+      "name": "LeftHandIndex",
+      "parent": 39,
+      "offset": [
+        0.25,
+        -0.25,
+        0.90616
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 165,
+      "end_sites": []
+    },
+    {
+      "name": "LeftHandIndex1",
+      "parent": 54,
+      "offset": [
+        9.088005,
+        4e-06,
+        0.820136
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 168,
+      "end_sites": []
+    },
+    {
+      "name": "LeftHandIndex2",
+      "parent": 55,
+      "offset": [
+        4.77655,
+        0.0,
+        0.431054
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 171,
+      "end_sites": []
+    },
+    {
+      "name": "LeftHandIndex3",
+      "parent": 56,
+      "offset": [
+        2.865135,
+        0.0,
+        0.258561
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 174,
+      "end_sites": []
+    },
+    {
+      "name": "LeftHandIndex4",
+      "parent": 57,
+      "offset": [
+        1.745476,
+        0.0,
+        0.157519
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 177,
+      "end_sites": [
+        [
+          1.745476,
+          0.0,
+          0.157518
+        ]
+      ]
+    },
+    {
+      "name": "LeftHandThumb1",
+      "parent": 54,
+      "offset": [
+        0.167542,
+        -0.75,
+        0.924962
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 180,
+      "end_sites": []
+    },
+    {
+      "name": "LeftHandThumb2",
+      "parent": 59,
+      "offset": [
+        5.551453,
+        0.857117,
+        2.302688
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 183,
+      "end_sites": []
+    },
+    {
+      "name": "LeftHandThumb3",
+      "parent": 60,
+      "offset": [
+        3.625626,
+        0.55978,
+        1.503871
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 186,
+      "end_sites": []
+    },
+    {
+      "name": "LeftHandThumb4",
+      "parent": 61,
+      "offset": [
+        2.195244,
+        0.338936,
+        0.910563
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 189,
+      "end_sites": [
+        [
+          2.195244,
+          0.338936,
+          0.910564
+        ]
+      ]
+    },
+    {
+      "name": "RightUpLeg",
+      "parent": 0,
+      "offset": [
+        -8.786538,
+        0.0,
+        0.0
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 192,
+      "end_sites": []
+    },
+    {
+      "name": "RightLeg",
+      "parent": 63,
+      "offset": [
+        0.0,
+        -42.17041,
+        0.0
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 195,
+      "end_sites": []
+    },
+    {
+      "name": "RightFoot",
+      "parent": 64,
+      "offset": [
+        0.0,
+        -45.94915,
+        0.0
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 198,
+      "end_sites": []
+    },
+    {
+      "name": "RightForeFoot",
+      "parent": 65,
+      "offset": [
+        0.0,
+        -4.685799,
+        0.0
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 201,
+      "end_sites": []
+    },
+    {
+      "name": "RightToeBase",
+      "parent": 66,
+      "offset": [
+        0.0,
+        0.0,
+        18.351074
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 204,
+      "end_sites": []
+    },
+    {
+      "name": "RightToeBaseEnd",
+      "parent": 67,
+      "offset": [
+        0.0,
+        0.0,
+        6.416922
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 207,
+      "end_sites": [
+        [
+          0.0,
+          0.0,
+          6.416927
+        ]
+      ]
+    },
+    {
+      "name": "LeftUpLeg",
+      "parent": 0,
+      "offset": [
+        8.786538,
+        0.0,
+        0.0
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 210,
+      "end_sites": []
+    },
+    {
+      "name": "LeftLeg",
+      "parent": 69,
+      "offset": [
+        0.0,
+        -42.17041,
+        0.0
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 213,
+      "end_sites": []
+    },
+    {
+      "name": "LeftFoot",
+      "parent": 70,
+      "offset": [
+        0.0,
+        -45.94915,
+        0.0
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 216,
+      "end_sites": []
+    },
+    {
+      "name": "LeftForeFoot",
+      "parent": 71,
+      "offset": [
+        0.0,
+        -4.685799,
+        0.0
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 219,
+      "end_sites": []
+    },
+    {
+      "name": "LeftToeBase",
+      "parent": 72,
+      "offset": [
+        0.0,
+        0.0,
+        18.351074
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 222,
+      "end_sites": []
+    },
+    {
+      "name": "LeftToeBaseEnd",
+      "parent": 73,
+      "offset": [
+        0.0,
+        0.0,
+        7.522032
+      ],
+      "channels": [
+        "Xrotation",
+        "Yrotation",
+        "Zrotation"
+      ],
+      "channel_start": 225,
+      "end_sites": [
+        [
+          0.0,
+          0.0,
+          7.522036
+        ]
+      ]
+    }
+  ],
+  "channel_count": 228,
+  "topology_signature": "9f136daf240e99ddf62fe13557f66801597dd389f5d976d6446f739c42606df5",
+  "skeleton_signature": "c25ac9a11d4ab9ce8931c3e2503ce3669964f1b2c241b5530fef3a6d75ce12bf",
+  "source_bvh": "D:\\Capstone_Project\\BEAT_Motion_Raw\\beat_english_v0.2.1\\beat_english_v0.2.1\\1\\1_wayne_0_1_1.bvh",
+  "dataset": "BEAT",
+  "units": "source units; conversion scale must be supplied explicitly",
+  "coordinate_system": "source BVH axes; retained without conversion"
+}

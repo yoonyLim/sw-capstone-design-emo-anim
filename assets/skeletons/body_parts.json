@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "topology_signature": "9f136daf240e99ddf62fe13557f66801597dd389f5d976d6446f739c42606df5",
+  "parts": {
+    "torso": {
+      "output_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "output_names": [
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Spine2",
+        "Spine3",
+        "Neck",
+        "Neck1",
+        "Head",
+        "HeadEnd"
+      ],
+      "context_indices": [],
+      "context_names": []
+    },
+    "left_arm": {
+      "output_indices": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62
+      ],
+      "output_names": [
+        "LeftShoulder",
+        "LeftArm",
+        "LeftForeArm",
+        "LeftHand",
+        "LeftHandMiddle1",
+        "LeftHandMiddle2",
+        "LeftHandMiddle3",
+        "LeftHandMiddle4",
+        "LeftHandRing",
+        "LeftHandRing1",
+        "LeftHandRing2",
+        "LeftHandRing3",
+        "LeftHandRing4",
+        "LeftHandPinky",
+        "LeftHandPinky1",
+        "LeftHandPinky2",
+        "LeftHandPinky3",
+        "LeftHandPinky4",
+        "LeftHandIndex",
+        "LeftHandIndex1",
+        "LeftHandIndex2",
+        "LeftHandIndex3",
+        "LeftHandIndex4",
+        "LeftHandThumb1",
+        "LeftHandThumb2",
+        "LeftHandThumb3",
+        "LeftHandThumb4"
+      ],
+      "context_indices": [
+        4
+      ],
+      "context_names": [
+        "Spine3"
+      ]
+    },
+    "right_arm": {
+      "output_indices": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "output_names": [
+        "RightShoulder",
+        "RightArm",
+        "RightForeArm",
+        "RightHand",
+        "RightHandMiddle1",
+        "RightHandMiddle2",
+        "RightHandMiddle3",
+        "RightHandMiddle4",
+        "RightHandRing",
+        "RightHandRing1",
+        "RightHandRing2",
+        "RightHandRing3",
+        "RightHandRing4",
+        "RightHandPinky",
+        "RightHandPinky1",
+        "RightHandPinky2",
+        "RightHandPinky3",
+        "RightHandPinky4",
+        "RightHandIndex",
+        "RightHandIndex1",
+        "RightHandIndex2",
+        "RightHandIndex3",
+        "RightHandIndex4",
+        "RightHandThumb1",
+        "RightHandThumb2",
+        "RightHandThumb3",
+        "RightHandThumb4"
+      ],
+      "context_indices": [
+        4
+      ],
+      "context_names": [
+        "Spine3"
+      ]
+    },
+    "left_leg": {
+      "output_indices": [
+        69,
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "output_names": [
+        "LeftUpLeg",
+        "LeftLeg",
+        "LeftFoot",
+        "LeftForeFoot",
+        "LeftToeBase",
+        "LeftToeBaseEnd"
+      ],
+      "context_indices": [
+        0
+      ],
+      "context_names": [
+        "Hips"
+      ]
+    },
+    "right_leg": {
+      "output_indices": [
+        63,
+        64,
+        65,
+        66,
+        67,
+        68
+      ],
+      "output_names": [
+        "RightUpLeg",
+        "RightLeg",
+        "RightFoot",
+        "RightForeFoot",
+        "RightToeBase",
+        "RightToeBaseEnd"
+      ],
+      "context_indices": [
+        0
+      ],
+      "context_names": [
+        "Hips"
+      ]
+    }
+  }
+}

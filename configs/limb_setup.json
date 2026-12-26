@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "seed": 2026,
+  "skeleton": "assets/skeletons/beat_skeleton.json",
+  "body_parts": "assets/skeletons/body_parts.json",
+  "manifest": "manifests/paired_recordings.jsonl",
+  "splits": "manifests/splits",
+  "cache_root": "D:/Capstone_Project/emo_anim_cache/v2",
+  "run_root": "runs",
+  "motion": {
+    "source_units_to_metres": 0.01,
+    "target_fps": 60,
+    "source_fps_policy": "read_from_each_BVH; resample rotations on SO(3), never reinterpret frame times",
+    "window_frames": 64,
+    "stride_frames": 64,
+    "representation": "6d_first_two_matrix_rows",
+    "preserve_root_translation": true,
+    "normalization_split": "beat_train"
+  },
+  "training": {
+    "microbatch": 2,
+    "accumulation_steps": 8,
+    "limb_channels": 32,
+    "mixed_precision": "float16",
+    "initial_phase": "limb_reconstruction",
+    "emotion_phase_requires_verified_labels": true,
+    "epochs": 30,
+    "learning_rate": 0.001,
+    "num_workers": 0,
+    "loss_weights": {"rotation": 1.0, "feature": 0.1, "position": 1.0, "velocity": 0.01}
+  },
+  "note": "Stage-one BEAT limb reconstruction. Root translation is preserved, not predicted. Emotion transfer and ZEGGS retargeting are separate subsequent stages. Length scale 0.01 is an explicit project assumption."
+}

@@ -1,0 +1,96 @@
+.lab {
+    flex-grow: 1;
+    font-size: 15px;
+}
+
+.options {
+    flex-grow: 1;
+}
+
+.lab.hidden, .options.hidden, #baseline.hidden {
+    display: none;
+}
+
+.captions {
+    flex-direction: row;
+    margin-top: 16px;
+    flex-grow: 1;
+}
+
+.captions > Label {
+    width: 50%;
+    -unity-text-align: upper-center;
+    font-size: 18px;
+    color: rgb(24, 31, 38);
+}
+
+#controls {
+    padding: 4px 8px;
+    background-color: rgb(56, 56, 56);
+    color: rgb(238, 238, 238);
+}
+
+.row {
+    flex-direction: row;
+    align-items: center;
+    height: 32px;
+}
+
+.row > Button {
+    height: 26px;
+    min-width: 65px;
+    color: rgb(18, 18, 18);
+    background-color: rgb(196, 196, 196);
+    padding: 0 10px;
+    font-size: 15px;
+}
+
+.row > Button:hover {
+    background-color: rgb(220, 220, 220);
+}
+
+.row > Button.selected, .row > Button:active {
+    background-color: rgb(85, 85, 85);
+    color: white;
+}
+
+.row > Label {
+    color: rgb(238, 238, 238);
+    font-size: 15px;
+    margin-right: 6px;
+}
+
+.row > .group {
+    margin-left: 18px;
+}
+
+.row > Slider {
+    flex-grow: 1;
+    height: 24px;
+    margin: 0 8px;
+}
+
+#status {
+    flex-grow: 1;
+    flex-shrink: 1;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    margin-left: 14px;
+}
+
+#status.error {
+    color: rgb(255, 194, 182);
+}
+
+#strength-value {
+    width: 46px;
+}
+
+#playback-time {
+    width: 132px;
+}
+
+#sound {
+    width: 92px;
+}

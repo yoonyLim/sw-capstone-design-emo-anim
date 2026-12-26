@@ -1,0 +1,11 @@
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Bb]uild*/
+*.csproj
+*.sln
+!Packages/*.json
+!Assets/Resources/comparison_audio.wav
+!Assets/StreamingAssets/Speech demo.wav
